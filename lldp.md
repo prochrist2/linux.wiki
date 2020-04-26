@@ -1,0 +1,28 @@
+#!/usr/bin/bash<p>
+<p>
+vendor=`dmidecode -s bios-vendor `<p>
+<p>
+if [ "$vendor" = "HP" ] ; then<p>
+<p>
+for my_int in `ls -l /sys/class/net/ | awk '{ print $9 }' | egrep '(ens|eno)'`<p>
+do<p>
+    lldptool set-lldp -i $my_int adminStatus=rxtx<p>
+    lldptool -T -i $my_int -V sysName enableTx=yes<p>
+    lldptool -T -i $my_int -V portDesc enableTx=yes<p>
+    lldptool -T -i $my_int -V sysDesc enableTx=yes<p>
+    lldptool -T -i $my_int -V sysCap enableTx=yes<p>
+    lldptool -T -i $my_int -V mngAddr enableTx=yes<p>
+done<p>
+<p>
+else<p>
+for my_int in `ls -l /sys/class/net/ | awk '{ print $9 }' | awk '{ if(substr($1,1,1)=="p") print substr($1,1,4) }' | sort | uniq`<p>
+do<p>
+    lldptool set-lldp -i $my_int adminStatus=rxtx<p>
+    lldptool -T -i $my_int -V sysName enableTx=yes<p>
+    lldptool -T -i $my_int -V portDesc enableTx=yes<p>
+    lldptool -T -i $my_int -V sysDesc enableTx=yes<p>
+    lldptool -T -i $my_int -V sysCap enableTx=yes<p>
+    lldptool -T -i $my_int -V mngAddr enableTx=yes<p>
+done<p>
+<p>
+fi<p>
