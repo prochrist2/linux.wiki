@@ -26,3 +26,10 @@ do<p>
 done<p>
 <p>
 fi<p>
+
+
+<p>
+[root@bslab-nova0104 ~]# lldptool get-lldp -i eno1 adminStatus<p>
+adminStatus=rxtx<p>
+[root@bslab-nova0104 ~]# lldptool -i eno1 -t -n<p>
+Chassis ID TLV<p>
