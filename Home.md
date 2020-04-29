@@ -1,1 +1,3 @@
-Welcome to the linux wiki!
+마지막 시간입니다. <p>
+
+힘내십시요<p>
