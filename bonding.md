@@ -9,7 +9,6 @@
 <br>IPADDR=128.0.1.10
 <br>NETMASK=255.255.0.0
 <br>ONBOOT=yes
-<br>ONBOOT=no
 <br>BOOTPROTO=none
 <br>BONDING_OPTS="mode=1 miimon=100 fail_over_mac=1 primary=ens33"
 <br>
