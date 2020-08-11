@@ -1,3 +1,9 @@
+<br>yum install -y lldpad
+<br>systemctl restart lldpad
+<br>systemctl enable lldpad
+<br>
+<br>vi /etc/rc.d/rc.local 아래 script 추가
+<br>
 #!/usr/bin/bash<p>
 <p>
 vendor=`dmidecode -s bios-vendor `<p>
