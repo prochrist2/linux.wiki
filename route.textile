@@ -1,3 +1,6 @@
+route add 128.1.1.10/32 gw 10.20.64.1 dev ens34   ## 서버 부팅 시 삭제됨
+route del 128.1.1.10/32 
+
 [root@test_upf_ems:/etc/sysconfig/network-scripts] cat route-eth2 
 172.21.45.0/24 via 172.29.151.1
 172.21.47.0/24 via 172.29.151.1
