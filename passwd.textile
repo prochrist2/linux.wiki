@@ -1,0 +1,7 @@
+passwd -x 99999 5gnms ### 패스워크 변경 기간 없애기 (MAX)
+
+chage -M 99999 5gnms #### 패스워크 변경 기간 없애기 (MAX)
+
+chage -d 2020-09-01 5gnms  #### 패스워드 변경 날짜 변경 (lastday)
+
+useradd -D (=cat /etc/default/useradd) ### 사용자 생성 기본 옵션
