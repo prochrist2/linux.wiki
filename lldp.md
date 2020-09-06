@@ -1,3 +1,4 @@
+<br>yum list installed | grep lldp
 <br>yum install -y lldpad
 <br>systemctl restart lldpad
 <br>systemctl enable lldpad
