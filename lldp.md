@@ -1,4 +1,5 @@
 <br>yum list installed | grep lldp
+<br>rpm -qa | grep lldp
 <br>yum search lldpad
 <br>yum install -y lldpad
 <br>systemctl restart lldpad
