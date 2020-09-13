@@ -6,11 +6,8 @@ mv *.repo /tmp
 
 
 [root@sojg_nov000 yum.repos.d]# cat media.repo 
-[InstallMedia]
+[mediarepo]
 name=my_repo
-metadata_expire=-1
-gpgcheck=0
-cost=500
 baseurl=file:///media
 
 
