@@ -1,3 +1,4 @@
+ip route
 route add 128.1.1.10/32 gw 10.20.64.1 dev ens34   ## 서버 부팅 시 삭제됨
 route del 128.1.1.10/32 
 
