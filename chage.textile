@@ -7,3 +7,13 @@ Chage –M 90 5gnms (또는 passwd 5gnms –x 60)
 3) chage -l 5gnms
 chage -M -1 5gnms
 chage -M 99999 5gnms  (=passwd 5gnms –x 99999)
+
+4) usermod –G wheel 5gnms
+cat /etc/group
+
+또는 
+
+vi /etc/sudoers
+5gnms    ALL=(ALL)       ALL
+
+5gnms    ALL=NOPASSWD:/bin/ls
