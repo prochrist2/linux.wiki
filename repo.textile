@@ -1,5 +1,9 @@
 yum repolist
 mount -o loop /var/lib/libvirt/images/CentOS-7-x86_64-DVD-1708.iso /media
+또는
+cd /rum/media/busan/Centos 7 x86_64
+cp * /media
+cp *.* /media
 
 cd /etc/yum.repos.d/
 mv *.repo /tmp
@@ -9,6 +13,8 @@ mv *.repo /tmp
 [mediarepo]
 name=my_repo
 baseurl=file:///media
+gpgcheck=0
+enabled=1
 
 
 yum repolist
