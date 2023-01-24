@@ -32,3 +32,9 @@
 <br>SLAVE=yes
 <br>[root@nova010 network-scripts]# 
 <br>
+
+
+
+bonding 모듈 삭제
+rmmod bonding
+lsmod | grep bond
