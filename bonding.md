@@ -36,5 +36,5 @@
 
 
 bonding 모듈 삭제
-rmmod bonding
-lsmod | grep bond
+<br>rmmod bonding
+<br>lsmod | grep bond
