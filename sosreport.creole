@@ -4,6 +4,5 @@ sosreport --batch --all-logs
 file path : 
 /var/tmp/sosreport-xxx.tar.xz
  
-확인 부탁드립니다.
-감사합니다. 
+tar -xvf sosreport*.xz
  
