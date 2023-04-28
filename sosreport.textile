@@ -1,5 +1,5 @@
 수행 방법 : 
-# sosreport --batch --all-logs
+sosreport --batch --all-logs
  
 file path : 
 /var/tmp/sosreport-xxx.tar.xz
