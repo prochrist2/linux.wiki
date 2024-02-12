@@ -1,0 +1,4 @@
+echo "HISTTIMEFORMAT=\"[%F %T %Z] \"" >> /etc/profile
+source /etc/profile
+
+history
