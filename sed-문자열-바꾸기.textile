@@ -1,0 +1,9 @@
+1. 변경 확인
+sed '/centos/ s/^/#/' /etc/ntp.conf
+
+2. 변경
+sed -i '/centos/ s/^/#/' /etc/ntp.conf
+echo "server 172.21.47.11" >> /etc/ntp.conf
+systemctl restart ntpd
+systemctl status ntpd
+ntpq -p
