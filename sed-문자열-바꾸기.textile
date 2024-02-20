@@ -1,7 +1,11 @@
+0. 단순 변경
+sed -i 's/.72/.73/g' connect_* 
+
+
 1. 변경 확인
 sed '/centos/ s/^/#/' /etc/ntp.conf
 
-2. 변경
+2. 앞에 주석 처리
 sed -i '/centos/ s/^/#/' /etc/ntp.conf
 echo "server 172.21.47.11" >> /etc/ntp.conf
 systemctl restart ntpd
