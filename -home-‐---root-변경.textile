@@ -1,0 +1,28 @@
+df -h
+
+1. 
+umount /home
+
+2. 
+vi /etc/fstab
+
+/home 라인 주석 처리
+
+
+3. lvdisplay
+
+
+4. lvremove /dev/rhel/home
+
+
+5. lvdisplay
+
+6. lvextend -L +2.3T /dev/rhel/root
+
+
+7. lvdisplay
+
+8. xfs_growfs /dev/rhel/root
+
+9. df -h
+
